@@ -1,1 +1,1 @@
-[[CRT Monitors]]
+link:https://github.com/jmesmon/docs/wiki/CRT[CRT Monitors]
