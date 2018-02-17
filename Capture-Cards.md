@@ -1,4 +1,4 @@
-| Card              | CMPSV | S-V | Component | YUV | Tuner | BPw | RGB | V4L |
+| Card              | CMPSV | S-V | YPbPr | YUV | Tuner | BPw | RGB | V4L |
 |-------------------|-------|-----|-----------|-----|-------|-----|-----|-----|
 | [[WinTV-HVR-1950]]| Y     | Y   | N         | N   | Y     | N   | |
 | [[GVUSB-2]]       | Y     | Y   | N         | Y   | N     | Y   |     | N   |
