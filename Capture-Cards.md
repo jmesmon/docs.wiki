@@ -12,11 +12,11 @@
 
 ## key
  - inputs:
-  - CMPSV: composite video (yellow rca)
-  - S-V: s-video (4-pin din, Y/C, luma/chroma, seperated-video)
-  - YPbPr: composite video
+   - CMPSV: composite video (yellow rca)
+   - S-V: s-video (4-pin din, Y/C, luma/chroma, seperated-video)
+   - YPbPr: composite video
  - YUV: captures in raw YUV
  - Tuner: includes a cable/ota tuner of some sort (and antenna hookup)
- - BPw: ???
+ - BPw: bus powered. If `N`, an external power supply is required.
  - RGB: captures in raw RGB
  - V4L: has existing v4l drivers
