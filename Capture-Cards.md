@@ -8,7 +8,7 @@
 | [[ViewCast 260e]] | PCIe| Y     | Y   | Y         |     |       |     | |  Y |
 | [[AJA Kona LHe]]  | PCIe|      |     |           |     |       |     | | N |
 | [[AJA Kona LHi]]  | PCIe|      |     |           |     |       |     | | N|
-
+| [[Hauppauge USB-Live 2]] | USB | Y | Y | N | Y | N | Y | N | Y |
 
 ## key
  - inputs:
