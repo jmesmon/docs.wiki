@@ -7,15 +7,18 @@
 
  - Socketed flash (?) labeled
 
+```
     [3 Chinese characters]
     v2.2
     2218-0E22
+```
 
  - Back of case
- 
+ ```
     2218-0E22
     Model No.:
     TBC-1
     EC0072
     Serial No:
     201710110009
+```
