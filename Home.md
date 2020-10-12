@@ -2,4 +2,4 @@
 - [Digital8](https://docs.google.com/spreadsheets/d/1IDmdh5247qt3cRqFy7TF-j3I4cqtDbY9B-EtdL1PW9M/edit?usp=sharing)
 - [[Capture Cards]]
 - [[TBC]]
-- [[Webcam]]
+- [[Webcam and Digital Capture Devices]]
