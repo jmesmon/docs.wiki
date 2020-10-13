@@ -6,4 +6,4 @@
 | [[Logitech C920]]        | USB       | ? | ? | ? | ? | ?
 | [[Logitech C922]]        | USB       | ? | ? | ? | ? | ? 
 | [[HD Video 1080p 60fps]] | USB3 HDMI | YUV,MJPG | 60 | n/a | n/a | 60 | 1920x1080@60
-| [[Cam Link 4k]]          | USB3 HDMI | YUYV,NV12,YU12 |  59.95  | ?       | ?   | ?
+| [[Cam Link 4k]]          | USB3 HDMI | YUYV,NV12,YU12 |  59.95  | ?       | ?   | ? | 4k@30
