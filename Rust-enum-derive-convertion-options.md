@@ -1,0 +1,12 @@
+ - num_enum
+ - enum-primitive-derive
+ - enum_primitive (old)
+ - enumn
+ - enum-tryfrom
+ - plain_enum
+ - enum-repr
+ - derive-try-from-primitive
+ - cenum
+ - boolenum
+ - numeric-enum-macro
+  
