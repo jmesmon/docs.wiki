@@ -9,4 +9,4 @@
  - cenum
  - boolenum
  - numeric-enum-macro
-  
+ - num-derive
