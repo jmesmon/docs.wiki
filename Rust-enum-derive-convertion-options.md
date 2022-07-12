@@ -31,6 +31,8 @@
  - boolenum
  - numeric-enum-macro
  - num-derive
+ - [enumscribe_derive](https://docs.rs/enumscribe_derive/latest/enumscribe_derive/)
+   - string to enum, enum to string derive
  - enum_primitive (old)
  
 
