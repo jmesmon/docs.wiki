@@ -2,6 +2,7 @@
 | ----------------------|-------|------|-----------|---------|------------|------------|---------------|----------------|----------------|
 | num_enum              | N     | Y    | Y         | Y       | Y          | Y          | N             | Y              | unchecked only |
 | enum-primitive-derive | Y     | N    | N         | N       | N          | N          | N             | Y              | N              |
+| enumn                 | 
   
 
  - [num_enum](https://docs.rs/num_enum/0.5.7/num_enum/)
@@ -16,8 +17,12 @@
    - discriminants required
    - no repr required (or used, traits accept values of multiple types, with suffixed fn's for each integer type)
    - no catch all or alternate value mappinging
- - enum_primitive (old)
- - enumn
+ - [enumn](https://docs.rs/enumn/0.1.4/enumn/)
+   - no traits
+   - one assoc fn: `pub fn n(value: Repr) -> Option<Self>`
+   - no discriminants required, but allowed/respected
+   - no catch all
+   - repr not required, will use generic Into<i64> if absent
  - enum-tryfrom
  - plain_enum
  - enum-repr
@@ -26,3 +31,9 @@
  - boolenum
  - numeric-enum-macro
  - num-derive
+ - enum_primitive (old)
+ 
+
+Other lists:
+
+ - https://internals.rust-lang.org/t/derive-tryfrom-for-c-like-enums/12940/5
