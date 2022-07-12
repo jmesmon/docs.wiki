@@ -1,4 +1,4 @@
-| crate                 | req disc | req repr | catch all | alt val | core::Into | core::From | core::TryFrom | custom TryFrom | fn from | fn from unchecked | fn to |
+| crate                 | req disc | req repr | catch all | alt val | core::Into | core::From | core::TryFrom | custom TryFrom | fn from | fn from unsafe | fn to |
 | ----------------------|------------|-----------|-----------|---------|------------|------------|---------------|----------------|----------------|--------------------------|--------------|
 | num_enum              | N          | Y         | Y         | Y       | Y          | Y          | N             | Y              | N | Y | N | enum-primitive-derive | Y          | N         | N         | N       | N          | N          | N             | Y              | N | N | N             |
 | enumn                 | N          | N         | N         | N       | N          | N          | N             | N              | Y | N | N             |
