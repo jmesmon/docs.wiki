@@ -1,5 +1,21 @@
- - num_enum
- - enum-primitive-derive
+| crate    | discriminants | repr | catch all | alt-val |
+| ---------|---------------|------|-----------|---------|
+| num_enum | no            | yes. | yes.      | yes.    |
+| enum-primitive-derive | yes | no | no | no |
+
+
+ - [num_enum](https://docs.rs/num_enum/0.5.7/num_enum/)
+   - traits: `num_enum::TryFromPrimitive`, `num_enum::FromPrimitive`, `core::Into`, `core::From` (all optional dependent on derive used)
+   - defines optionally associated fn `from_unchecked()`.
+   - no discriminants required
+   - repr required (traits accept values equal to the repr type)
+   - provides alternative value mapping support
+   - catch all supported
+ - [enum-primitive-derive](https://docs.rs/enum-primitive-derive/0.2.2/enum_primitive_derive/)
+   - traits: `num_traits::ToPrimitive`, `num_traits::FromPrimitive`
+   - discriminants required
+   - no repr required (or used, traits accept values of multiple types, with suffixed fn's for each integer type)
+   - no catch all or alternate value mappinging
  - enum_primitive (old)
  - enumn
  - enum-tryfrom
