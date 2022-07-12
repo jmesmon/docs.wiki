@@ -1,8 +1,8 @@
-| crate                 | disc. | repr | catch all | alt-val | core::Into | core::From | core::TryFrom | custom TryFrom | assoc. fn      |
-| ----------------------|-------|------|-----------|---------|------------|------------|---------------|----------------|----------------|
-| num_enum              | N     | Y    | Y         | Y       | Y          | Y          | N             | Y              | unchecked only |
-| enum-primitive-derive | Y     | N    | N         | N       | N          | N          | N             | Y              | N              |
-| enumn                 | N     | N    | N         | N       | N          | N          | N             | N              | Y              |
+| crate                 | req. disc. | req. repr | catch all | alt-val | core::Into | core::From | core::TryFrom | custom TryFrom | assoc. fn      |
+| ----------------------|------------|-----------|-----------|---------|------------|------------|---------------|----------------|----------------|
+| num_enum              | N          | Y         | Y         | Y       | Y          | Y          | N             | Y              | unchecked only |
+| enum-primitive-derive | Y          | N         | N         | N       | N          | N          | N             | Y              | N              |
+| enumn                 | N          | N         | N         | N       | N          | N          | N             | N              | Y              |
   
 
  - [num_enum](https://docs.rs/num_enum/0.5.7/num_enum/)
