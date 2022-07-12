@@ -1,7 +1,7 @@
 | crate    | disc. | repr | catch all | alt-val |
 | ---------|---------------|------|-----------|---------|
-| num_enum | no            | yes | yes      | yes    |
-| enum-primitive-derive | yes | no | no | no |
+| num_enum | N            | Y | Y      | Y    |
+| enum-primitive-derive | Y | N | N | N |
 
 
  - [num_enum](https://docs.rs/num_enum/0.5.7/num_enum/)
