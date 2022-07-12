@@ -1,4 +1,4 @@
-| crate    | discriminants | repr | catch all | alt-val |
+| crate    | disc. | repr | catch all | alt-val |
 | ---------|---------------|------|-----------|---------|
 | num_enum | no            | yes. | yes.      | yes.    |
 | enum-primitive-derive | yes | no | no | no |
