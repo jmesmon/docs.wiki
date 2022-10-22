@@ -1,0 +1,15 @@
+
+- [test-logger](https://github.com/psFried/test-logger)
+  - init function you call
+  - uses `log` api
+- [tracing-test](https://github.com/dbrgn/tracing-test)
+  - `test` attribute replacement
+    - alternate attr avaliable for attr stacking
+  - uses `tracing` api
+- [test-log](https://crates.io/crates/test-log)
+  - `test` attribute replacement
+    - attr stacking via attr argument
+  - uses `log` api
+- [test-env-log](https://crates.io/crates/test-env-log)
+  - `test` attribute replacement
+  - uses `log` api
