@@ -34,6 +34,7 @@
  - [enumscribe_derive](https://docs.rs/enumscribe_derive/latest/enumscribe_derive/)
    - string to enum, enum to string derive
  - enum_primitive (old)
+ - strum_macros (FromRepr)
  
 
 Other lists:
