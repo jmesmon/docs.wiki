@@ -1,0 +1,6 @@
+- [crane](https://github.com/ipetkov/crane)
+- [naersk](https://github.com/nix-community/naersk)
+- [crate2nix](https://github.com/kolloch/crate2nix)
+- [cargo2nix](https://github.com/cargo2nix/cargo2nix)
+- [nocargo](https://github.com/oxalica/nocargo)
+- nixpkgs buildRustPackage
