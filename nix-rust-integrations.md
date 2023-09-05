@@ -1,5 +1,6 @@
 - [crane](https://github.com/ipetkov/crane)
 - [naersk](https://github.com/nix-community/naersk)
+  - cross compilation is broken: https://github.com/nix-community/naersk/issues/268
 - [crate2nix](https://github.com/kolloch/crate2nix)
 - [cargo2nix](https://github.com/cargo2nix/cargo2nix)
 - [nocargo](https://github.com/oxalica/nocargo)
